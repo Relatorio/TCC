@@ -1,0 +1,20 @@
+{
+  "modelo": "deit_tiny_patch16_224",
+  "resolucao": 192,
+  "device_inferencia": "cpu",
+  "arquivo_pesos": "champion_weights_cpu_20261116_215306.pth",
+  "n_test": 1240,
+  "positiva": "defect_ = 1 (defeito)",
+  "negativa": "template_ = 0 (sem defeito)",
+  "verdadeiros_negativos_TN": 437,
+  "falsos_positivos_FP": 183,
+  "falsos_negativos_FN": 72,
+  "verdadeiros_positivos_TP": 548,
+  "acuracia_pct": 79.43548387096774,
+  "precisao_defeito_pct": 74.96580027359782,
+  "recall_defeito_pct": 88.38709677419355,
+  "taxa_falsos_negativos_pct": 11.612903225806452,
+  "especificidade_sem_defeito_pct": 70.48387096774194,
+  "f1_defeito_pct": 81.12509252405626,
+  "acuracia_balanceada_pct": 79.43548387096774
+}

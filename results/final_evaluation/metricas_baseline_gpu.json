@@ -1,0 +1,20 @@
+{
+  "modelo": "deit_small_patch16_224",
+  "resolucao": 224,
+  "device_inferencia": "cpu",
+  "arquivo_pesos": "champion_weights_gpu_20261116_230017.pth",
+  "n_test": 1240,
+  "positiva": "defect_ = 1 (defeito)",
+  "negativa": "template_ = 0 (sem defeito)",
+  "verdadeiros_negativos_TN": 493,
+  "falsos_positivos_FP": 127,
+  "falsos_negativos_FN": 85,
+  "verdadeiros_positivos_TP": 535,
+  "acuracia_pct": 82.9032258064516,
+  "precisao_defeito_pct": 80.81570996978851,
+  "recall_defeito_pct": 86.29032258064517,
+  "taxa_falsos_negativos_pct": 13.709677419354838,
+  "especificidade_sem_defeito_pct": 79.51612903225806,
+  "f1_defeito_pct": 83.46333853354135,
+  "acuracia_balanceada_pct": 82.90322580645162
+}
