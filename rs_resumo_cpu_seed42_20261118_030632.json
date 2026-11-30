@@ -1,0 +1,67 @@
+{
+  "metodo": "random_search_reutilizando_GAEngine",
+  "execucao": "20261118_030632",
+  "resultado_fitness": 91.95472046080138,
+  "max_lat_ms": 349.09084998071194,
+  "dispositivo_treino": "cuda",
+  "nome_gpu": "NVIDIA A100-SXM4-40GB",
+  "pytorch": "2.14.1+cu130",
+  "cuda_pytorch": "13.0",
+  "treino_proxy_imagens": 1328,
+  "val_proxy_imagens": 432,
+  "heldout_nao_utilizado_imagens": 1240,
+  "grupos_treino": [
+    "12000",
+    "12100",
+    "12300",
+    "44000",
+    "50600",
+    "77000",
+    "92000"
+  ],
+  "grupos_val": [
+    "13000"
+  ],
+  "tempo_total_s": 57353.188420937,
+  "contagens": {
+    "amostras_geradas": 6000,
+    "avaliacoes_nao_cache": 6000,
+    "status_Inviavel": 243,
+    "status_Erro_Construcao": 2015,
+    "status_OK": 1847,
+    "avaliacoes_bem_sucedidas_nao_cache": 1847,
+    "tentativas_de_treino_estimadas": 1847,
+    "amostras_viaveis_com_resultado": 1847,
+    "status_Erro_Extrapolacao": 1895
+  },
+  "configuracao_e_hashes": {
+    "target": "cpu",
+    "lambda_val": 0.5,
+    "lut": "/content/lut_final.pkl",
+    "predictor": "/content/predictor_cpu.pt",
+    "data": "/content/dataset_flat",
+    "manifest": "/content/split_manifest_group.csv",
+    "ga_pop": 120,
+    "ga_gens": 50,
+    "n_samples": 6000,
+    "proxy_epochs": 8,
+    "proxy_train_size": 1400,
+    "proxy_val_size": 360,
+    "batch_size": 64,
+    "seed": 42,
+    "seed_split": 42,
+    "seed_avaliacao": 42,
+    "sha256": {
+      "random_search_comparavel.py": "7aad5df1f3a283a93bd03e1c112ac69e3836f9fa8a284d79ab2d61ef1106966b",
+      "run_ga.py": "0b5084dacc62a898954cb23e269acb4ada48c812c7876f61c240a62394f8ee49",
+      "common.py": "5b6ff71cf609be42718b7ebf3d97e8a653398850d08e792cc32419e2baa21085",
+      "mlp_predictor.py": "a5e14d321cd5408bc1c6f4bc497b0304ca7f52ef154b28c22baf057ebcca9ae0",
+      "manifest": "2c8720af748dc381671c795cf742519de240bd7146614079d28014f774a42f05",
+      "lut": "9ff702cdfda0a9f4e0e5d102ce662b9616a322dc8802d30c904c8087fc51959c",
+      "predictor": "ea10fbb416dd0e260b00ab03929e262778b83cd3cb76677edcb3e62a06e3ae1a"
+    }
+  },
+  "log_csv": "/content/drive/MyDrive/TCC-Pessoal/rs_log_cpu_seed42_20261118_030632.csv",
+  "nota_orcamento": "6000 amostras nominais nao significam 6000 treinamentos efetivos",
+  "resultado_pkl": "/content/drive/MyDrive/TCC-Pessoal/resultado_rs_cpu_seed42_20261118_030632.pkl"
+}
